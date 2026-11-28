@@ -10,6 +10,13 @@
     --font-primary: 'Nunito', sans-serif;
     --font-secondary: 'Poppins', sans-serif;
 
+    /* VELOCIDADES DE TRANSICIÓN FIJAS */
+    --animation-duration: 0.3s;         /* Para animaciones generales */
+    --transition-fast: 0.15s ease;     /* Para efectos hiper rápidos (hover de íconos, bordes) */
+    --transition-normal: 0.3s ease;   /* Para tarjetas, botones y elementos generales */
+    --transition-slow: 0.5s ease;     /* Para modales, apertura de menús o animaciones grandes */
+    --transition-smooth: all 0.25s ease-in-out; /* Para transiciones suaves en todos los elementos */
+
     /* Colores base */
     --black: #000000;
     --white: #ffffff;
@@ -37,6 +44,7 @@
     --light: #eceff1;
 
     /* Colores púrpura y rosas */
+    --purple: #c18aff;
     --dark-purple: #3c122c;
     --medium-purple: #762ba3;
     --light-purple: #ae40f0;
@@ -58,6 +66,8 @@
     --blue-light: #e2f1f8;
     --dark-overlay: rgba(33, 49, 63, 0.95);
     --black-shadow: rgba(0, 0, 0, 0.2);
+
+    --gold-light: #EED06D;
 
     /* Sombras */
     --shadow-dark: rgba(33, 49, 63, 0.3);
