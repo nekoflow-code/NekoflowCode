@@ -1,12 +1,23 @@
-# Archivos del sistema operativo
+# Archivos de sistema operativo y editores
 .DS_Store
 Thumbs.db
 desktop.ini
+*.swp
+*~
 
 # Configuraciones de editores de código
 .vscode/
 .idea/
+*.suo
+*.user
 
 # Carpetas de dependencias o logs (por si más adelante suman algo con Node.js o npm)
+*.log
 node_modules/
 npm-debug.log*
+yarn-debug.log*
+.cache/
+
+# Archivos temporales o de prueba local
+*.tmp
+*.bak
